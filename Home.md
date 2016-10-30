@@ -41,6 +41,9 @@ You can use BZWTools -> New Map to create an empty world object.
 New world objects can be found in the Prefabs folder and can be dragged into the world object and then positioned.
 Only objects attached to the root world object will be exported.
 
+#Note
+Unity uses a "Y is UP" coordinate system. BZFlag uses a "Z is up" system. The BZW import/export functions will handle this mapping for you. When editing in unity, use Y like Z and make things be where they look right, the tools will handle the translation for you.
+
 
 
 
