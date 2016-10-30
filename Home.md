@@ -7,6 +7,7 @@
     https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/
 
 2) Get the UnityBZWTools package.
+  https://github.com/JeffM2501/UnityBZWTools/releases
   This is a pre-made package for unity. It will give you everything you need to edit and create BZW maps in Unity.
     Alternatively, if you don't want to run from a package, you can clone the repository and open the UnityProject folder in your unity editor.
 
