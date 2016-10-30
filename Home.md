@@ -2,17 +2,25 @@
 
 1) Get the Unity3D Editor
   All you need is the person.al edition. It is free. You do not have to give anyone any money.
+
   https://store.unity.com/download?ref=personal
+
    If you are on linux, you can try the beta version of the unity editor for linux
+
     https://forum.unity3d.com/threads/unity-on-linux-release-notes-and-known-issues.350256/
 
 2) Get the UnityBZWTools package.
+
   https://github.com/JeffM2501/UnityBZWTools/releases
+
   This is a pre-made package for unity. It will give you everything you need to edit and create BZW maps in Unity.
+
     Alternatively, if you don't want to run from a package, you can clone the repository and open the UnityProject folder in your unity editor.
 
 3) Open Unity.
+
   If you are using the package, create a new project anywhere you want, and then use Assets -> Import Package -> Custom Package to add the unity tools to your project.
+
   If you are running from the source tree, then select the Unity Project folder as your project to open.
 
 4) Open the Test Scene.
